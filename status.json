@@ -1,7 +1,7 @@
 {
-  "status": "down",
-  "component": "site",
-  "message": "OffTorque is currently experiencing a service outage. We are working to restore it and will update this notice as soon as we know more.",
-  "incident_key": "20261201T1152-site",
-  "updated_at": "2026-12-01T18:36:34.713Z"
+  "status": "up",
+  "component": null,
+  "message": null,
+  "incident_key": null,
+  "updated_at": "2026-12-01T18:44:44.927Z"
 }
