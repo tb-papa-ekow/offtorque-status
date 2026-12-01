@@ -1,6 +1,6 @@
 {
   "state": "down",
-  "consecutive_failures": 14,
+  "consecutive_failures": 15,
   "component": "site",
   "incident_key": "20261201T1152-site",
   "declared_at": "2026-12-01T11:52:07.429Z"
